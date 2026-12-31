@@ -7,7 +7,7 @@
 - Sửa lỗi hiển thị ngắt dòng ở hộp thông báo bảo mật dữ liệu.
 
 ## v1.0.1
-- Thêm nút **Liên hệ mua (200k)** gửi email trực tiếp tới `hocbaicungcon@gmail.com` kèm sẵn ID máy.
+- Thêm nút liên hệ xin cấp bản quyền (200k) gửi email trực tiếp tới `hocbaicungcon@gmail.com` kèm sẵn ID máy.
 - Sửa lỗi cache tài nguyên tĩnh trên WKWebView (macOS).
 - Đóng gói bảo vệ mã nguồn (Cython + UPX) cho bản thương mại Windows & macOS.
 

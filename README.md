@@ -55,9 +55,9 @@ Trong **Cấu hình chuyển đổi (⚙) → Công thức toán Word (`.docx`)*
 
 ## Thông tin bản quyền thương mại
 
-- Cho phép dùng thử đầy đủ tính năng trước khi mua.
-- **Giá bản quyền vĩnh viễn theo máy:** **200.000đ / máy**.
+- Cho phép dùng thử đầy đủ tính năng trước khi xin cấp bản quyền.
+- **Phí cấp bản quyền vĩnh viễn theo máy:** **200.000đ / máy**.
 - **Cách kích hoạt:**
-  1. Mở app → bấm **Dùng thử** (hoặc **Kích hoạt / Mua (200k)**) để lấy **ID máy** dạng `XXXX-XXXX-XXXX-XXXX`.
-  2. Bấm **Liên hệ mua (200k)** hoặc gửi email kèm **ID máy** tới **hocbaicungcon@gmail.com**.
+  1. Mở app → bấm **Dùng thử** (hoặc **Kích hoạt / Xin cấp bản quyền**) để lấy **ID máy** dạng `XXXX-XXXX-XXXX-XXXX`.
+  2. Bấm nút liên hệ trong hộp thoại bản quyền hoặc gửi email kèm **ID máy** tới **hocbaicungcon@gmail.com** để xin cấp bản quyền (phí duy trì 200.000đ / máy).
   3. Dán mã Serial nhận được vào hộp thoại bản quyền và bấm **Kích hoạt bản quyền** (xác thực hoàn toàn offline).
