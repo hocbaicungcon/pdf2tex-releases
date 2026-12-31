@@ -1,6 +1,6 @@
 # Lịch sử phiên bản PDF2TeX Offline
 
-## v1.0.2
+## v1.1
 - Bổ sung 4 chế độ xuất công thức toán Word (`.docx`): Word Equation mặc định, Word Equation cỡ lớn giống MathType gốc, MathType Toggle-TeX (`$...$`), và MathType Toggle-TeX cỡ lớn (`\displaystyle`).
 - Thêm cơ chế cập nhật nhanh (Delta Update): tái sử dụng toàn bộ model AI offline và thư viện đã cài, chỉ tải phần mã & giao diện thay đổi.
 - Hiển thị trạng thái bản quyền & số ngày dùng thử ngay trên màn hình chính.
