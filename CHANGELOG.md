@@ -1,6 +1,11 @@
 # Lịch sử phiên bản PDF2TeX Offline
 
 ## v1.6
+- **Lõi Pure ONNX Runtime INT8 & `pypdfium2`:** Loại bỏ hoàn toàn phụ thuộc PyTorch/Transformers/EasyOCR/Pix2Text/PyMuPDF — bộ cài gọn nhẹ hơn nhiều, khởi động nhanh và an toàn giấy phép thương mại (Apache-2.0/BSD).
+- **Xuất công thức MathType OLE chuẩn (`Equation.DSMT4` + MTEF v5 + EMF vector):** Tích hợp xuất trực tiếp công thức MathType gốc trong `.docx` bên cạnh Word OMML và Toggle-TeX.
+- **Hỗ trợ đa môn (Toán & Tiếng Anh) & Nhập/trộn đề Word (`.docx`):** Mở trực tiếp file `.docx`, nhận diện câu hỏi tiếng Anh và trộn đề ngay từ Word.
+- **Ngân hàng câu hỏi cục bộ & Trình sửa câu hỏi trực quan:** Lưu trữ, tìm kiếm, quản lý câu hỏi ngay trên máy tính.
+- **Khay hệ thống (System Tray / Menu Bar):** Chạy nền gọn nhẹ, chụp vùng công thức/đề thi nhanh bằng `Ctrl+Alt+S` (Windows) hoặc phím tắt macOS rồi dán thẳng vào ứng dụng.
 - **Xem nhanh tức thì (KaTeX offline):** Hiển thị trực tiếp công thức Toán, đáp án, bảng số liệu và hình cắt ngay khi chỉnh sửa mà không cần cài TeX.
 - **Khoanh vùng PDF trực quan & Thư viện hình vẽ:** Kéo khung ngay trên trang PDF để OCR lại, cắt hình (tự cắt viền trắng) hoặc nhận diện bảng biến thiên sang `tkz-tab`; quản lý thumbnail, đổi nhanh `width` và dọn ảnh rác.
 - **Tự động nhận diện đáp án:** Bắt đáp án từ bảng đáp án cuối đề hoặc phương án tô màu, gạch chân, in đậm trong PDF gốc.
